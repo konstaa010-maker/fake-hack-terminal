@@ -1,0 +1,33 @@
+body {
+    margin: 0;
+    background-color: black;
+    color: #00ff00;
+    font-family: monospace;
+    overflow: hidden;
+}
+
+#terminal {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 2;
+}
+
+canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.cursor {
+    display: inline-block;
+    width: 10px;
+    background-color: #00ff00;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    50% {
+        background-color: transparent;
+    }
+}
